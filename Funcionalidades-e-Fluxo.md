@@ -1,6 +1,4 @@
-# Funcionalidades e Fluxo
-
-**Funcionalidades implementadas:**
+# **Funcionalidades implementadas:**
 - Visualização de oportunidades de voluntariado em lista (feed)
 - Visualização de detalhes de cada vaga
 - Inscrição do usuário logado em uma oportunidade
